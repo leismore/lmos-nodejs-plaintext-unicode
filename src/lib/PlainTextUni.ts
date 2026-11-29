@@ -91,6 +91,54 @@ class PlainTextUni {
     }
 
     /**
+     * 
+     * @param eol - The EOL character to use for the output string. LS & PS by default.
+     * @throws {PTUError}
+     *   3    invalid_EOL
+     */
+    public toString(eol?: NonUnicodeEOL): string {
+
+        // Declarations
+        let output = '';
+
+        // Check inputs
+        if ( eol !== undefined && !ALL_NON_UNICODE_EOL.includes(eol) )
+        {
+            throw new PTUError({
+                code: '3',
+                message: 'invalid_EOL'
+            });
+        }
+        
+        // Empty string
+        if (this.text === null) {
+            return '';
+        }
+
+        // Convert to string using Unicode EOL characters
+        for (const paragraph of this.text) {
+
+            if (paragraph.length === 0) {
+                output += UNICODE_PARAGRAPH_SEPARATOR;
+                continue;
+            }
+
+            const p:string = ( paragraph.join(UNICODE_LINE_SEPARATOR) +
+                UNICODE_PARAGRAPH_SEPARATOR );
+
+            output += p;
+        }
+
+        // Unicode EOLs to the specified EOL, if provided
+        if (eol !== undefined) {
+            output = output.replaceAll(UNICODE_PARAGRAPH_SEPARATOR, eol);
+            output = output.replaceAll(UNICODE_LINE_SEPARATOR, eol);
+        }
+
+        return output;
+    }
+
+    /**
      * Normalize end-of-line characters.
      * The Unicode EOL characters (LS and PS) will be preserved.
      * All non-Unicode EOL characters will be converted to the specified EOL.
