@@ -56,7 +56,7 @@ class PlainTextUni {
         }
 
         // Normalize NLFs
-        text = PlainTextUni.normalize_eol(text);
+        text = PlainTextUni.normalizeEOL(text);
 
         if (nlfAs === 'PS') {
             text = text.replaceAll(PLAINTEXT_LINE_BREAK, UNICODE_PARAGRAPH_SEPARATOR);
@@ -148,7 +148,7 @@ class PlainTextUni {
      *   2    not_string
      *   3    invalid_EOL
      */
-    public static normalize_eol(
+    public static normalizeEOL(
         text : string,
         eol  : NonUnicodeEOL = NonUnicodeEOL.PT_LINE_BREAK
     ): string {
