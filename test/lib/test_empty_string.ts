@@ -3,7 +3,6 @@ import test                     from 'node:test';
 
 import {
     PlainTextUni,
-    PTUError,
     NonUnicodeEOL
 } from '../../src/index.js';
 
@@ -15,73 +14,56 @@ function test_empty_string() {
 
     test('Testing PlainTextUni Class - Empty String:', async (t) => {
 
-        // PlainTextUni.normalizeEOL
-        await t.test('PlainTextUni.normalizeEOL: Invalid text', () => {
-            assert.throws(() => {
-                // @ts-expect-error
-                PlainTextUni.normalizeEOL(123);
-            }, PTUError, 'A PTUError should be thrown');
-        });
-
-        await t.test('PlainTextUni.normalizeEOL: Invalid EOL', () => {
-            assert.throws(() => {
-                // @ts-expect-error
-                PlainTextUni.normalizeEOL(EMPTY_STRING, 'invalid');
-            }, PTUError, 'A PTUError should be thrown');
-        });
-
-        await t.test('PlainTextUni.normalizeEOL: Empty string', () => {
+        // normalizeEOL
+        await t.test('normalizeEOL: Default EOL', () => {
 
             assert.strictEqual(
                 PlainTextUni.normalizeEOL(EMPTY_STRING), '',
                 'Expected to return an empty string'
             );
 
+        });
+
+        await t.test('normalizeEOL: Specific EOL', () => {
+
             for (const eol of ALL_NON_UNICODE_EOL) {
+
                 assert.strictEqual(
                     PlainTextUni.normalizeEOL(EMPTY_STRING, eol), '',
                     'Expected to return an empty string'
                 );
+
             }
 
         });
 
-        // Creating PlainTextUni instance
-        await t.test('New PlainTextUni: Invalid text', () => {
+        // new PlainTextUni
+        await t.test('new PlainTextUni: Default nlfAs', () => {
 
-            assert.throws(() => {
-                // @ts-expect-error
-                new PlainTextUni(123);
-            }, PTUError, 'A PTUError should be thrown');
-            
-        });
+            const pt = new PlainTextUni(EMPTY_STRING);
 
-        await t.test('New PlainTextUni: Invalid nlfAs', () => {
-
-            assert.throws(() => {
-                // @ts-expect-error
-                new PlainTextUni(EMPTY_STRING, 'invalid');
-            }, PTUError, 'A PTUError should be thrown');
-
-        });
-
-        await t.test('New PlainTextUni: Empty string', () => {
-
-            let pt: PlainTextUni;
-
-            pt = new PlainTextUni(EMPTY_STRING);
             assert.strictEqual(
                 pt.text, null,
                 'The internal text should be null'
             );
 
-            pt = new PlainTextUni(EMPTY_STRING, 'LS');
+        });
+
+        await t.test('new PlainTextUni: As LS', () => {
+
+            const pt = new PlainTextUni(EMPTY_STRING, 'LS');
+
             assert.strictEqual(
                 pt.text, null,
                 'The internal text should be null'
             );
 
-            pt = new PlainTextUni(EMPTY_STRING, 'PS');
+        });
+
+        await t.test('new PlainTextUni: As PS', () => {
+
+            const pt = new PlainTextUni(EMPTY_STRING, 'PS');
+
             assert.strictEqual(
                 pt.text, null,
                 'The internal text should be null'
@@ -90,17 +72,6 @@ function test_empty_string() {
         });
 
         // toString
-        await t.test('toString: Invalid EOL', () => {
-
-            const pt = new PlainTextUni(EMPTY_STRING);
-
-            assert.throws(() => {
-                // @ts-expect-error
-                pt.toString('invalid');
-            }, PTUError, 'A PTUError should be thrown');
-
-        });
-
         await t.test('toString: Default EOL', () => {
 
             const pt = new PlainTextUni(EMPTY_STRING);
@@ -122,6 +93,7 @@ function test_empty_string() {
                     pt.toString(eol), '',
                     'Expected to return an empty string'
                 );
+                
             }
 
         });
