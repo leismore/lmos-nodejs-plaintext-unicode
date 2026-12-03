@@ -1,34 +1,23 @@
 /**
- * Test Unicode cases.
+ * Test UNICODE_TYPICAL.
  */
 
 import assert                   from 'node:assert/strict';
 import test                     from 'node:test';
 
 import {
-    PLAINTEXT_LINE_BREAK as CRLF,
-    UNICODE_LINE_SEPARATOR as LS,
+    PLAINTEXT_LINE_BREAK        as CRLF,
+    UNICODE_LINE_SEPARATOR      as LS,
     UNICODE_PARAGRAPH_SEPARATOR as PS,
     PlainTextUni,
     NonUnicodeEOL
-} from '../../src/index.js';
+} from '../../../src/index.js';
 
-import {
-    UNICODE_TYPICAL,
-    UNICODE_NOT_END_WITH_LSPS,
-    UNICODE_EMPTY_PARAGRAPH,
-    UNICODE_EMPTY_LINE,
-    UNICODE_EMPTY_PARAGRAPH_LINE,
-    UNICODE_SINGLE,
-    UNICODE_SINGLE_LS,
-    UNICODE_SINGLE_PS,
-    UNICODE_SINGLE_LSPS,
-    UNICODE_MIXED
-} from './cases.js';
+import { UNICODE_TYPICAL } from '../cases.js';
 
 const ALL_NON_UNICODE_EOL = [ ... new Set( Object.values(NonUnicodeEOL) ) ];
 
-function test_unicode() {
+function test_UNICODE_TYPICAL() {
 
     test('Testing PlainTextUni Class - UNICODE_TYPICAL:', async (t) => {
 
@@ -177,4 +166,4 @@ function test_unicode() {
     });  // End of the top-level test.
 }
 
-export { test_unicode };
+export { test_UNICODE_TYPICAL };
