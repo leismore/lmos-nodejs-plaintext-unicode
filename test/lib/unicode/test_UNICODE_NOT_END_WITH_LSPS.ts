@@ -63,16 +63,13 @@ function test_UNICODE_NOT_END_WITH_LSPS() {
                 [
                     [
                         'Paragraph 1: Line 1 - 这是第一段的开头。',
-                        'Paragraph 1: Line 2 - More text here.',
-                        ''
+                        'Paragraph 1: Line 2 - More text here.'
                     ],
                     [
                         'Paragraph 2: Line 1 - Another paragraph starts here.',
                         'Paragraph 2: Line 2 - Continuation of the second paragraph.',
-                        'Paragraph 2: Line 3 - 这是第二段的最后一行。',
-                        ''
-                    ],
-                    []
+                        'Paragraph 2: Line 3 - 这是第二段的最后一行。'
+                    ]
                 ],
                 'Should parse the text into an array of paragraphs and lines'
             );
@@ -88,16 +85,13 @@ function test_UNICODE_NOT_END_WITH_LSPS() {
                 [
                     [
                         'Paragraph 1: Line 1 - 这是第一段的开头。',
-                        'Paragraph 1: Line 2 - More text here.',
-                        ''
+                        'Paragraph 1: Line 2 - More text here.'
                     ],
                     [
                         'Paragraph 2: Line 1 - Another paragraph starts here.',
                         'Paragraph 2: Line 2 - Continuation of the second paragraph.',
-                        'Paragraph 2: Line 3 - 这是第二段的最后一行。',
-                        ''
-                    ],
-                    []
+                        'Paragraph 2: Line 3 - 这是第二段的最后一行。'
+                    ]
                 ],
                 'Should parse the text into an array of paragraphs and lines'
             );
@@ -113,16 +107,13 @@ function test_UNICODE_NOT_END_WITH_LSPS() {
                 [
                     [
                         'Paragraph 1: Line 1 - 这是第一段的开头。',
-                        'Paragraph 1: Line 2 - More text here.',
-                        ''
+                        'Paragraph 1: Line 2 - More text here.'
                     ],
                     [
                         'Paragraph 2: Line 1 - Another paragraph starts here.',
                         'Paragraph 2: Line 2 - Continuation of the second paragraph.',
-                        'Paragraph 2: Line 3 - 这是第二段的最后一行。',
-                        ''
-                    ],
-                    []
+                        'Paragraph 2: Line 3 - 这是第二段的最后一行。'
+                    ]
                 ],
                 'Should parse the text into an array of paragraphs and lines'
             );
