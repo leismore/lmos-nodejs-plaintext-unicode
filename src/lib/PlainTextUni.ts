@@ -129,6 +129,8 @@ class PlainTextUni {
             output += p;
         }
 
+        output = output.slice(0, -1); // Remove the last paragraph separator
+
         // Unicode EOLs to the specified EOL, if provided
         if (eol !== undefined) {
             output = output.replaceAll(UNICODE_PARAGRAPH_SEPARATOR, eol);
