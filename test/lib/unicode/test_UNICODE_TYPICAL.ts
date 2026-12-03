@@ -63,16 +63,13 @@ function test_UNICODE_TYPICAL() {
                 [
                     [
                         'Paragraph 1: Line 1 - Some text here.',
-                        'Paragraph 1: Line 2 - 更多的文字。',
-                        ''
+                        'Paragraph 1: Line 2 - 更多的文字。'
                     ],
                     [
                         'Paragraph 2: Line 1 - 这是第二段的开头。',
                         'Paragraph 2: Line 2 - Continuation of the second paragraph.',
-                        'Paragraph 2: Line 3 - Yet another line in the second paragraph.',
-                        ''
-                    ],
-                    []
+                        'Paragraph 2: Line 3 - Yet another line in the second paragraph.'
+                    ]
                 ],
                 'Should parse the text into an array of paragraphs and lines'
             );
@@ -88,16 +85,13 @@ function test_UNICODE_TYPICAL() {
                 [
                     [
                         'Paragraph 1: Line 1 - Some text here.',
-                        'Paragraph 1: Line 2 - 更多的文字。',
-                        ''
+                        'Paragraph 1: Line 2 - 更多的文字。'
                     ],
                     [
                         'Paragraph 2: Line 1 - 这是第二段的开头。',
                         'Paragraph 2: Line 2 - Continuation of the second paragraph.',
-                        'Paragraph 2: Line 3 - Yet another line in the second paragraph.',
-                        ''
-                    ],
-                    []
+                        'Paragraph 2: Line 3 - Yet another line in the second paragraph.'
+                    ]
                 ],
                 'Should parse the text into an array of paragraphs and lines'
             );
@@ -113,16 +107,13 @@ function test_UNICODE_TYPICAL() {
                 [
                     [
                         'Paragraph 1: Line 1 - Some text here.',
-                        'Paragraph 1: Line 2 - 更多的文字。',
-                        ''
+                        'Paragraph 1: Line 2 - 更多的文字。'
                     ],
                     [
                         'Paragraph 2: Line 1 - 这是第二段的开头。',
                         'Paragraph 2: Line 2 - Continuation of the second paragraph.',
-                        'Paragraph 2: Line 3 - Yet another line in the second paragraph.',
-                        ''
-                    ],
-                    []
+                        'Paragraph 2: Line 3 - Yet another line in the second paragraph.'
+                    ]
                 ],
                 'Should parse the text into an array of paragraphs and lines'
             );
