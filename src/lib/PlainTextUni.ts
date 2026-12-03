@@ -65,11 +65,16 @@ class PlainTextUni {
         }
 
         // Parse the text
-        paragraphs = text.split(UNICODE_PARAGRAPH_SEPARATOR);
-
-        if (paragraphs.at(-1) !== '') {
-            paragraphs.push('');
+        if (text.at(-1) === UNICODE_PARAGRAPH_SEPARATOR) {
+            text = text.slice(0, -1);
         }
+
+        if (text === '') {
+            this.text = [[]];
+            return;
+        }
+
+        paragraphs = text.split(UNICODE_PARAGRAPH_SEPARATOR);
 
         for (const paragraph of paragraphs) {
 
@@ -80,8 +85,8 @@ class PlainTextUni {
 
             lines = paragraph.split(UNICODE_LINE_SEPARATOR);
             
-            if (lines.at(-1) !== '') {
-                lines.push('');
+            if (lines.at(-1) === '') {
+                lines.pop();
             }
 
             final.push(lines);
@@ -121,15 +126,16 @@ class PlainTextUni {
             if (paragraph.length === 0) {
                 output += UNICODE_PARAGRAPH_SEPARATOR;
                 continue;
+            } else {
+                const p:string = (
+                    paragraph.join(UNICODE_LINE_SEPARATOR) +
+                    UNICODE_LINE_SEPARATOR                 +
+                    UNICODE_PARAGRAPH_SEPARATOR
+                );
+                output += p;
             }
 
-            const p:string = ( paragraph.join(UNICODE_LINE_SEPARATOR) +
-                UNICODE_PARAGRAPH_SEPARATOR );
-
-            output += p;
         }
-
-        output = output.slice(0, -1); // Remove the last paragraph separator
 
         // Unicode EOLs to the specified EOL, if provided
         if (eol !== undefined) {
