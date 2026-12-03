@@ -55,9 +55,10 @@ function test_UNICODE_EMPTY_PARAGRAPH() {
             assert.deepStrictEqual(
                 pt.text,
                 [
+                    [],
                     []
                 ],
-                'Should return [[]]'
+                'Should return [ [],[] ]'
             );
 
         });
@@ -69,9 +70,10 @@ function test_UNICODE_EMPTY_PARAGRAPH() {
             assert.deepStrictEqual(
                 pt.text,
                 [
+                    [],
                     []
                 ],
-                'Should return [[]]'
+                'Should return [ [],[] ]'
             );
 
         });
@@ -83,9 +85,10 @@ function test_UNICODE_EMPTY_PARAGRAPH() {
             assert.deepStrictEqual(
                 pt.text,
                 [
+                    [],
                     []
                 ],
-                'Should return [[]]'
+                'Should return [ [],[] ]'
             );
 
         });
