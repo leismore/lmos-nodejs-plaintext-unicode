@@ -7,7 +7,6 @@ import test                     from 'node:test';
 
 import {
     PLAINTEXT_LINE_BREAK        as CRLF,
-    UNICODE_LINE_SEPARATOR      as LS,
     UNICODE_PARAGRAPH_SEPARATOR as PS,
     PlainTextUni,
     NonUnicodeEOL
@@ -33,13 +32,11 @@ function test_UNICODE_EMPTY_PARAGRAPH() {
 
         await t.test('normalizeEOL: Specific EOL', () => {
 
-            const normalized:string = PlainTextUni.normalizeEOL(UNICODE_EMPTY_PARAGRAPH);
-
             for (const eol of ALL_NON_UNICODE_EOL) {
 
                 assert.strictEqual(
                     PlainTextUni.normalizeEOL(UNICODE_EMPTY_PARAGRAPH, eol),
-                    normalized.replaceAll(CRLF, eol),
+                    PS,
                     'Should return a PS character'
                 );
 
@@ -54,11 +51,8 @@ function test_UNICODE_EMPTY_PARAGRAPH() {
 
             assert.deepStrictEqual(
                 pt.text,
-                [
-                    [],
-                    []
-                ],
-                'Should return [ [],[] ]'
+                [[]],
+                'Should return [[]]'
             );
 
         });
@@ -69,11 +63,8 @@ function test_UNICODE_EMPTY_PARAGRAPH() {
 
             assert.deepStrictEqual(
                 pt.text,
-                [
-                    [],
-                    []
-                ],
-                'Should return [ [],[] ]'
+                [[]],
+                'Should return [[]]'
             );
 
         });
@@ -84,11 +75,8 @@ function test_UNICODE_EMPTY_PARAGRAPH() {
 
             assert.deepStrictEqual(
                 pt.text,
-                [
-                    [],
-                    []
-                ],
-                'Should return [ [],[] ]'
+                [[]],
+                'Should return [[]]'
             );
 
         });
