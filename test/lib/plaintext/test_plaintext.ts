@@ -7,6 +7,7 @@ import { test_PT_NOT_END_WITH_CRLF } from './test_PT_NOT_END_WITH_CRLF.js';
 import { test_PT_EMPTY_LINE } from './test_PT_EMPTY_LINE.js';
 import { test_PT_EMPTY_PAGE } from './test_PT_EMPTY_PAGE.js';
 import { test_PT_EMPTY_LINE_PAGE } from './test_PT_EMPTY_LINE_PAGE.js';
+import { test_PT_SINGLE } from './test_PT_SINGLE.js';
 
 function test_plaintext() {
 
@@ -15,6 +16,7 @@ function test_plaintext() {
     test_PT_EMPTY_LINE();
     test_PT_EMPTY_PAGE();
     test_PT_EMPTY_LINE_PAGE();
+    test_PT_SINGLE();
 
 }
 
