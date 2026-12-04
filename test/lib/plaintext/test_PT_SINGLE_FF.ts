@@ -6,7 +6,6 @@ import assert                   from 'node:assert/strict';
 import test                     from 'node:test';
 
 import {
-    PLAINTEXT_LINE_BREAK        as CRLF,
     PLAINTEXT_PAGE_BREAK        as FF,
     UNICODE_LINE_SEPARATOR      as LS,
     UNICODE_PARAGRAPH_SEPARATOR as PS,
