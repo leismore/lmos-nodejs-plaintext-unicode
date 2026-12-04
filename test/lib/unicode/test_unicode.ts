@@ -9,6 +9,8 @@ import { test_UNICODE_EMPTY_LINE } from './test_UNICODE_EMPTY_LINE.js';
 import { test_UNICODE_EMPTY_PARAGRAPH_LINE } from './test_UNICODE_EMPTY_PARAGRAPH_LINE.js';
 import { test_UNICODE_SINGLE } from './test_UNICODE_SINGLE.js';
 import { test_UNICODE_SINGLE_LS } from './test_UNICODE_SINGLE_LS.js';
+import { test_UNICODE_SINGLE_PS } from './test_UNICODE_SINGLE_PS.js';
+
 
 function test_unicode() {
 
@@ -19,6 +21,7 @@ function test_unicode() {
     test_UNICODE_EMPTY_PARAGRAPH_LINE();
     test_UNICODE_SINGLE();
     test_UNICODE_SINGLE_LS();
+    test_UNICODE_SINGLE_PS();
 }
 
 export { test_unicode };
