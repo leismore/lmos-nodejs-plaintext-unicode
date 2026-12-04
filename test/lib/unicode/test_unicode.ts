@@ -11,6 +11,7 @@ import { test_UNICODE_SINGLE } from './test_UNICODE_SINGLE.js';
 import { test_UNICODE_SINGLE_LS } from './test_UNICODE_SINGLE_LS.js';
 import { test_UNICODE_SINGLE_PS } from './test_UNICODE_SINGLE_PS.js';
 import { test_UNICODE_SINGLE_LSPS } from './test_UNICODE_SINGLE_LSPS.js';
+import { test_UNICODE_MIXED } from './test_UNICODE_MIXED.js';
 
 
 function test_unicode() {
@@ -24,6 +25,7 @@ function test_unicode() {
     test_UNICODE_SINGLE_LS();
     test_UNICODE_SINGLE_PS();
     test_UNICODE_SINGLE_LSPS();
+    test_UNICODE_MIXED();
 }
 
 export { test_unicode };
