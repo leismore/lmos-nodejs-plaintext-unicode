@@ -5,6 +5,7 @@
 import { test_UNICODE_TYPICAL } from './test_UNICODE_TYPICAL.js';
 import { test_UNICODE_NOT_END_WITH_LSPS } from './test_UNICODE_NOT_END_WITH_LSPS.js';
 import { test_UNICODE_EMPTY_PARAGRAPH } from './test_UNICODE_EMPTY_PARAGRAPH.js';
+import { test_UNICODE_EMPTY_LINE } from './test_UNICODE_EMPTY_LINE.js';
 
 
 function test_unicode() {
@@ -12,6 +13,7 @@ function test_unicode() {
     test_UNICODE_TYPICAL();
     test_UNICODE_NOT_END_WITH_LSPS();
     test_UNICODE_EMPTY_PARAGRAPH();
+    test_UNICODE_EMPTY_LINE();
 }
 
 export { test_unicode };
