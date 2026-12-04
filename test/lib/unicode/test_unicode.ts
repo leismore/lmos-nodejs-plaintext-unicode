@@ -7,7 +7,7 @@ import { test_UNICODE_NOT_END_WITH_LSPS } from './test_UNICODE_NOT_END_WITH_LSPS
 import { test_UNICODE_EMPTY_PARAGRAPH } from './test_UNICODE_EMPTY_PARAGRAPH.js';
 import { test_UNICODE_EMPTY_LINE } from './test_UNICODE_EMPTY_LINE.js';
 import { test_UNICODE_EMPTY_PARAGRAPH_LINE } from './test_UNICODE_EMPTY_PARAGRAPH_LINE.js';
-
+import { test_UNICODE_SINGLE } from './test_UNICODE_SINGLE.js';
 
 function test_unicode() {
 
@@ -16,6 +16,7 @@ function test_unicode() {
     test_UNICODE_EMPTY_PARAGRAPH();
     test_UNICODE_EMPTY_LINE();
     test_UNICODE_EMPTY_PARAGRAPH_LINE();
+    test_UNICODE_SINGLE();
 }
 
 export { test_unicode };
