@@ -99,7 +99,7 @@ function test_PT_SINGLE() {
                 assert.strictEqual(
                     pt.toString(eol),
                     ('义' + eol + eol),
-                    'Should return 义 + eol + eol'
+                    'Should return 义 + EOL + EOL'
                 );
                 
             }
