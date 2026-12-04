@@ -9,6 +9,8 @@ import { test_PT_EMPTY_PAGE } from './test_PT_EMPTY_PAGE.js';
 import { test_PT_EMPTY_LINE_PAGE } from './test_PT_EMPTY_LINE_PAGE.js';
 import { test_PT_SINGLE } from './test_PT_SINGLE.js';
 import { test_PT_SINGLE_CRLF } from './test_PT_SINGLE_CRLF.js';
+import { test_PT_SINGLE_FF } from './test_PT_SINGLE_FF.js';
+
 
 function test_plaintext() {
 
@@ -19,6 +21,7 @@ function test_plaintext() {
     test_PT_EMPTY_LINE_PAGE();
     test_PT_SINGLE();
     test_PT_SINGLE_CRLF();
+    test_PT_SINGLE_FF();
 
 }
 
