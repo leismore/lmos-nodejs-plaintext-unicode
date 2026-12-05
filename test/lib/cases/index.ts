@@ -1080,3 +1080,5 @@ export {
     EBCDIC,
     MISC
 };
+
+export type { Case };
