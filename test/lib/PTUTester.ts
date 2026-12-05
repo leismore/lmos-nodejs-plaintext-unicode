@@ -25,6 +25,12 @@ class PTUTester {
         this.case = testCase;
     }
 
+    public testAll(): void {
+        this.testNormalizeEOL();
+        this.testConstructor();
+        this.testToString();
+    }
+
     public testNormalizeEOL(): void {
 
         test(`PlainTextUni.normalizeEOL - ${this.case.name}`, async (t) => {
