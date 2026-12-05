@@ -2,7 +2,7 @@
  * Case type definition
  */
 
-import { ParsedText } from '../../../src/lib/ParsedText.js';
+import type { ParsedText } from '../../../src/index.js';
 
 type Case = {
     name        : string;
@@ -13,4 +13,4 @@ type Case = {
     toString    : string;
 };
 
-export { Case };
+export type { Case };

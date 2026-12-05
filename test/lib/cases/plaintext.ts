@@ -3,11 +3,11 @@ import {
     PLAINTEXT_PAGE_BREAK        as FF,
     UNICODE_LINE_SEPARATOR      as LS,
     UNICODE_PARAGRAPH_SEPARATOR as PS
-} from '../../../src/lib/EOLs.js';
+} from '../../../src/index.js';
 
 import type {
     ParsedText
-} from '../../../src/lib/ParsedText.js';
+} from '../../../src/index.js';
 
 /**
  * ==========

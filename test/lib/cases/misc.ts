@@ -8,11 +8,11 @@ import {
     EOL_UNIX                    as UNIX,
     EOL_WIN                     as WIN,
     EOL_EBCDIC                  as EBCDIC
-} from '../../../src/lib/EOLs.js';
+} from '../../../src/index.js';
 
 import type {
     ParsedText
-} from '../../../src/lib/ParsedText.js';
+} from '../../../src/index.js';
 
 /**
  * ===============

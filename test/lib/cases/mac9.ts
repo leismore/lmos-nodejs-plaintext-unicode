@@ -8,11 +8,11 @@ import {
     UNICODE_LINE_SEPARATOR      as LS,
     UNICODE_PARAGRAPH_SEPARATOR as PS,
     EOL_MAC_9EARLIER            as MAC9
-} from '../../../src/lib/EOLs.js';
+} from '../../../src/index.js';
 
 import type {
     ParsedText
-} from '../../../src/lib/ParsedText.js';
+} from '../../../src/index.js';
 
 /**
  * ============
