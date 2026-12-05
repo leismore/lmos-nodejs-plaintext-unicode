@@ -10,6 +10,10 @@ import {
     EOL_EBCDIC                  as EBCDIC
 } from '../../../src/lib/EOLs.js';
 
+import type {
+    ParsedText
+} from '../../../src/lib/ParsedText.js';
+
 /**
  * ===============
  * MISC_MIXED_EOLS
@@ -43,7 +47,7 @@ const MISC_MIXED_EOLS_NORMALIZED = (
 );
 
 // Parsed text: Non-Unicode-EOL as LS
-const MISC_MIXED_EOLS_AS_LS = [
+const MISC_MIXED_EOLS_AS_LS: ParsedText = [
 
     [
         'Paragraph 1 - Line 1 - Page 1: Some text here.',
@@ -65,7 +69,7 @@ const MISC_MIXED_EOLS_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MISC_MIXED_EOLS_AS_PS = [
+const MISC_MIXED_EOLS_AS_PS: ParsedText = [
 
     [
         'Paragraph 1 - Line 1 - Page 1: Some text here.'

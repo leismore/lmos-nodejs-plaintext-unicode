@@ -6,6 +6,9 @@ import {
     EOL_WIN                     as WIN
 } from '../../../src/lib/EOLs.js';
 
+import type {
+    ParsedText
+} from '../../../src/lib/ParsedText.js';
 
 /**
  * ===========
@@ -32,7 +35,7 @@ const WIN_TYPICAL_NORMALIZED = (
 );
 
 // Parsed text: Non-Unicode-EOL as LS
-const WIN_TYPICAL_AS_LS = [
+const WIN_TYPICAL_AS_LS: ParsedText = [
 
     [
         'Page 1: Line 1 - Some text here.',
@@ -45,7 +48,7 @@ const WIN_TYPICAL_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const WIN_TYPICAL_AS_PS = [
+const WIN_TYPICAL_AS_PS: ParsedText = [
 
     [
         'Page 1: Line 1 - Some text here.'
@@ -107,7 +110,7 @@ const WIN_NOT_END_WITH_EOL_NORMALIZED = (
 );
 
 // Parsed text: Non-Unicode-EOL as LS
-const WIN_NOT_END_WITH_EOL_AS_LS = [
+const WIN_NOT_END_WITH_EOL_AS_LS: ParsedText = [
     [
         'Line 1: Page 1 - 这是第一页的开头。',
 
@@ -120,7 +123,7 @@ const WIN_NOT_END_WITH_EOL_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const WIN_NOT_END_WITH_EOL_AS_PS = [
+const WIN_NOT_END_WITH_EOL_AS_PS: ParsedText = [
     
     [
         'Line 1: Page 1 - 这是第一页的开头。'
@@ -166,10 +169,10 @@ const WIN_EMPTY_LINE      = WIN;
 const WIN_EMPTY_LINE_NORMALIZED = CRLF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const WIN_EMPTY_LINE_AS_LS = [['']];
+const WIN_EMPTY_LINE_AS_LS: ParsedText = [['']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const WIN_EMPTY_LINE_AS_PS = [[]];
+const WIN_EMPTY_LINE_AS_PS: ParsedText = [[]];
 
 // toString: LS, PS, and FF
 const WIN_EMPTY_LINE_TOSTRING = LS + PS;
@@ -188,10 +191,10 @@ const WIN_EMPTY_PAGE      = FF;
 const WIN_EMPTY_PAGE_NORMALIZED = FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const WIN_EMPTY_PAGE_AS_LS = [[FF]];
+const WIN_EMPTY_PAGE_AS_LS: ParsedText = [[FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const WIN_EMPTY_PAGE_AS_PS = WIN_EMPTY_PAGE_AS_LS;
+const WIN_EMPTY_PAGE_AS_PS: ParsedText = WIN_EMPTY_PAGE_AS_LS;
 
 // toString: LS, PS, and FF
 const WIN_EMPTY_PAGE_TOSTRING = FF + LS + PS;
@@ -210,10 +213,10 @@ const WIN_EMPTY_LINE_PAGE = WIN + FF;
 const WIN_EMPTY_LINE_PAGE_NORMALIZED = CRLF + FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const WIN_EMPTY_LINE_PAGE_AS_LS = [['', FF]];
+const WIN_EMPTY_LINE_PAGE_AS_LS: ParsedText = [['', FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const WIN_EMPTY_LINE_PAGE_AS_PS = [[], [FF]];
+const WIN_EMPTY_LINE_PAGE_AS_PS: ParsedText = [[], [FF]];
 
 // toString: LS, PS, and FF
 const WIN_EMPTY_LINE_PAGE_TOSTRING = LS + FF + LS + PS;
@@ -232,10 +235,10 @@ const WIN_SINGLE        = '信';
 const WIN_SINGLE_NORMALIZED = '信';
 
 // Parsed text: Non-Unicode-EOL as LS
-const WIN_SINGLE_AS_LS = [['信']];
+const WIN_SINGLE_AS_LS: ParsedText = [['信']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const WIN_SINGLE_AS_PS = WIN_SINGLE_AS_LS;
+const WIN_SINGLE_AS_PS: ParsedText = WIN_SINGLE_AS_LS;
 
 // toString: LS, PS, and FF
 const WIN_SINGLE_TOSTRING = '信' + LS + PS;
@@ -254,10 +257,10 @@ const WIN_SINGLE_EOL    = '信' + WIN;
 const WIN_SINGLE_EOL_NORMALIZED = '信' + CRLF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const WIN_SINGLE_EOL_AS_LS = [['信']];
+const WIN_SINGLE_EOL_AS_LS: ParsedText = [['信']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const WIN_SINGLE_EOL_AS_PS = [['信']];
+const WIN_SINGLE_EOL_AS_PS: ParsedText = [['信']];
 
 // toString: LS, PS, and FF
 const WIN_SINGLE_EOL_TOSTRING = '信' + LS + PS;
@@ -276,10 +279,10 @@ const WIN_SINGLE_FF     = '信' + FF;
 const WIN_SINGLE_FF_NORMALIZED = '信' + FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const WIN_SINGLE_FF_AS_LS = [['信' + FF]];
+const WIN_SINGLE_FF_AS_LS: ParsedText = [['信' + FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const WIN_SINGLE_FF_AS_PS = WIN_SINGLE_FF_AS_LS;
+const WIN_SINGLE_FF_AS_PS: ParsedText = WIN_SINGLE_FF_AS_LS;
 
 // toString: LS, PS, and FF
 const WIN_SINGLE_FF_TOSTRING = '信' + FF + LS + PS;
@@ -298,10 +301,10 @@ const WIN_SINGLE_EOL_FF = '信' + WIN + FF;
 const WIN_SINGLE_EOL_FF_NORMALIZED = '信' + CRLF + FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const WIN_SINGLE_EOL_FF_AS_LS = [['信', FF]];
+const WIN_SINGLE_EOL_FF_AS_LS: ParsedText = [['信', FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const WIN_SINGLE_EOL_FF_AS_PS = [['信'], [FF]];
+const WIN_SINGLE_EOL_FF_AS_PS: ParsedText = [['信'], [FF]];
 
 // toString: LS, PS, and FF
 const WIN_SINGLE_EOL_FF_TOSTRING = '信' + LS + FF + LS + PS;

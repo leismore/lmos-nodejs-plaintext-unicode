@@ -10,6 +10,9 @@ import {
     EOL_MAC_9EARLIER            as MAC9
 } from '../../../src/lib/EOLs.js';
 
+import type {
+    ParsedText
+} from '../../../src/lib/ParsedText.js';
 
 /**
  * ============
@@ -36,7 +39,7 @@ const MAC9_TYPICAL_NORMALIZED = (
 );
 
 // Parsed text: Non-Unicode-EOL as LS
-const MAC9_TYPICAL_AS_LS = [
+const MAC9_TYPICAL_AS_LS: ParsedText = [
     [
         'Page 1: Line 1 - Some text here.',
         'Page 1: Line 2 - 更多的文字。',
@@ -47,7 +50,7 @@ const MAC9_TYPICAL_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MAC9_TYPICAL_AS_PS = [
+const MAC9_TYPICAL_AS_PS: ParsedText = [
     [
         'Page 1: Line 1 - Some text here.'
     ],
@@ -109,7 +112,7 @@ const MAC9_NOT_END_WITH_EOL_NORMALIZED = (
 );
 
 // Parsed text: Non-Unicode-EOL as LS
-const MAC9_NOT_END_WITH_EOL_AS_LS = [
+const MAC9_NOT_END_WITH_EOL_AS_LS: ParsedText = [
 
     [
         'Line 1: Page 1 - 这是第一页的开头。',
@@ -124,7 +127,7 @@ const MAC9_NOT_END_WITH_EOL_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MAC9_NOT_END_WITH_EOL_AS_PS = [
+const MAC9_NOT_END_WITH_EOL_AS_PS: ParsedText = [
 
     [
         'Line 1: Page 1 - 这是第一页的开头。'
@@ -174,10 +177,10 @@ const MAC9_EMPTY_LINE      = MAC9;
 const MAC9_EMPTY_LINE_NORMALIZED = CRLF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const MAC9_EMPTY_LINE_AS_LS = [['']];
+const MAC9_EMPTY_LINE_AS_LS: ParsedText = [['']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MAC9_EMPTY_LINE_AS_PS = [[]];
+const MAC9_EMPTY_LINE_AS_PS: ParsedText = [[]];
 
 // toString: LS, PS, and FF
 const MAC9_EMPTY_LINE_TOSTRING = LS + PS;
@@ -196,10 +199,10 @@ const MAC9_EMPTY_PAGE      = FF;
 const MAC9_EMPTY_PAGE_NORMALIZED = FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const MAC9_EMPTY_PAGE_AS_LS = [[FF]];
+const MAC9_EMPTY_PAGE_AS_LS: ParsedText = [[FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MAC9_EMPTY_PAGE_AS_PS = MAC9_EMPTY_PAGE_AS_LS;
+const MAC9_EMPTY_PAGE_AS_PS: ParsedText = MAC9_EMPTY_PAGE_AS_LS;
 
 // toString: LS, PS, and FF
 const MAC9_EMPTY_PAGE_TOSTRING = FF + LS + PS;
@@ -218,10 +221,10 @@ const MAC9_EMPTY_LINE_PAGE = MAC9 + FF;
 const MAC9_EMPTY_LINE_PAGE_NORMALIZED = CRLF + FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const MAC9_EMPTY_LINE_PAGE_AS_LS = [['', FF]];
+const MAC9_EMPTY_LINE_PAGE_AS_LS: ParsedText = [['', FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MAC9_EMPTY_LINE_PAGE_AS_PS = [[], [FF]];
+const MAC9_EMPTY_LINE_PAGE_AS_PS: ParsedText = [[], [FF]];
 
 // toString: LS, PS, and FF
 const MAC9_EMPTY_LINE_PAGE_TOSTRING = LS + FF + LS + PS;
@@ -240,10 +243,10 @@ const MAC9_SINGLE        = '忠';
 const MAC9_SINGLE_NORMALIZED = '忠';
 
 // Parsed text: Non-Unicode-EOL as LS
-const MAC9_SINGLE_AS_LS = [['忠']];
+const MAC9_SINGLE_AS_LS: ParsedText = [['忠']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MAC9_SINGLE_AS_PS = MAC9_SINGLE_AS_LS;
+const MAC9_SINGLE_AS_PS: ParsedText = MAC9_SINGLE_AS_LS;
 
 // toString: LS, PS, and FF
 const MAC9_SINGLE_TOSTRING = '忠' + LS + PS;
@@ -262,10 +265,10 @@ const MAC9_SINGLE_EOL    = '忠' + MAC9;
 const MAC9_SINGLE_EOL_NORMALIZED = '忠' + CRLF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const MAC9_SINGLE_EOL_AS_LS = [['忠']];
+const MAC9_SINGLE_EOL_AS_LS: ParsedText = [['忠']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MAC9_SINGLE_EOL_AS_PS = [['忠']];
+const MAC9_SINGLE_EOL_AS_PS: ParsedText = [['忠']];
 
 // toString: LS, PS, and FF
 const MAC9_SINGLE_EOL_TOSTRING = '忠' + LS + PS;
@@ -284,10 +287,10 @@ const MAC9_SINGLE_FF     = '忠' + FF;
 const MAC9_SINGLE_FF_NORMALIZED = '忠' + FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const MAC9_SINGLE_FF_AS_LS = [['忠' + FF]];
+const MAC9_SINGLE_FF_AS_LS: ParsedText = [['忠' + FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MAC9_SINGLE_FF_AS_PS = MAC9_SINGLE_FF_AS_LS;
+const MAC9_SINGLE_FF_AS_PS: ParsedText = MAC9_SINGLE_FF_AS_LS;
 
 // toString: LS, PS, and FF
 const MAC9_SINGLE_FF_TOSTRING = '忠' + FF + LS + PS;
@@ -306,10 +309,10 @@ const MAC9_SINGLE_EOL_FF = '忠' + MAC9 + FF;
 const MAC9_SINGLE_EOL_FF_NORMALIZED = '忠' + CRLF + FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const MAC9_SINGLE_EOL_FF_AS_LS = [['忠', FF]];
+const MAC9_SINGLE_EOL_FF_AS_LS: ParsedText = [['忠', FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const MAC9_SINGLE_EOL_FF_AS_PS = [['忠'], [FF]];
+const MAC9_SINGLE_EOL_FF_AS_PS: ParsedText = [['忠'], [FF]];
 
 // toString: LS, PS, and FF
 const MAC9_SINGLE_EOL_FF_TOSTRING = '忠' + LS + FF + LS + PS;

@@ -5,6 +5,9 @@ import {
     UNICODE_PARAGRAPH_SEPARATOR as PS
 } from '../../../src/lib/EOLs.js';
 
+import type {
+    ParsedText
+} from '../../../src/lib/ParsedText.js';
 
 /**
  * ==========
@@ -25,7 +28,7 @@ const PT_TYPICAL = (
 const PT_TYPICAL_NORMALIZED = PT_TYPICAL;
 
 // Parsed text: Non-Unicode-EOL as LS
-const PT_TYPICAL_AS_LS = [
+const PT_TYPICAL_AS_LS: ParsedText = [
 
     [
         'Page 1: Line 1 - Some text here.',
@@ -38,7 +41,7 @@ const PT_TYPICAL_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const PT_TYPICAL_AS_PS = [
+const PT_TYPICAL_AS_PS: ParsedText = [
     [
         'Page 1: Line 1 - Some text here.'
     ],
@@ -92,7 +95,7 @@ const PT_NOT_END_WITH_CRLF = (
 const PT_NOT_END_WITH_CRLF_NORMALIZED = PT_NOT_END_WITH_CRLF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const PT_NOT_END_WITH_CRLF_AS_LS = [
+const PT_NOT_END_WITH_CRLF_AS_LS: ParsedText = [
     [
         'Line 1: Page 1 - 这是第一页的开头。',
 
@@ -105,7 +108,7 @@ const PT_NOT_END_WITH_CRLF_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const PT_NOT_END_WITH_CRLF_AS_PS = [
+const PT_NOT_END_WITH_CRLF_AS_PS: ParsedText = [
     [
         'Line 1: Page 1 - 这是第一页的开头。'
     ],
@@ -147,10 +150,10 @@ const PT_EMPTY_LINE      = CRLF;
 const PT_EMPTY_LINE_NORMALIZED = PT_EMPTY_LINE;
 
 // Parsed text: Non-Unicode-EOL as LS
-const PT_EMPTY_LINE_AS_LS = [['']];
+const PT_EMPTY_LINE_AS_LS: ParsedText = [['']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const PT_EMPTY_LINE_AS_PS = [[]];
+const PT_EMPTY_LINE_AS_PS: ParsedText = [[]];
 
 // toString: LS, PS, and FF
 const PT_EMPTY_LINE_TOSTRING = LS + PS;
@@ -169,10 +172,10 @@ const PT_EMPTY_PAGE      = FF;
 const PT_EMPTY_PAGE_NORMALIZED = PT_EMPTY_PAGE;
 
 // Parsed text: Non-Unicode-EOL as LS
-const PT_EMPTY_PAGE_AS_LS = [[FF]];
+const PT_EMPTY_PAGE_AS_LS: ParsedText = [[FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const PT_EMPTY_PAGE_AS_PS = PT_EMPTY_PAGE_AS_LS;
+const PT_EMPTY_PAGE_AS_PS: ParsedText = PT_EMPTY_PAGE_AS_LS;
 
 // toString: LS, PS, and FF
 const PT_EMPTY_PAGE_TOSTRING = FF + LS + PS;
@@ -191,10 +194,10 @@ const PT_EMPTY_LINE_PAGE = CRLF + FF;
 const PT_EMPTY_LINE_PAGE_NORMALIZED = PT_EMPTY_LINE_PAGE;
 
 // Parsed text: Non-Unicode-EOL as LS
-const PT_EMPTY_LINE_PAGE_AS_LS = [['', FF]];
+const PT_EMPTY_LINE_PAGE_AS_LS: ParsedText = [['', FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const PT_EMPTY_LINE_PAGE_AS_PS = [
+const PT_EMPTY_LINE_PAGE_AS_PS: ParsedText = [
     [],
     [FF]
 ];
@@ -216,10 +219,10 @@ const PT_SINGLE            = '义';
 const PT_SINGLE_NORMALIZED = PT_SINGLE;
 
 // Parsed text: Non-Unicode-EOL as LS
-const PT_SINGLE_AS_LS = [['义']];
+const PT_SINGLE_AS_LS: ParsedText = [['义']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const PT_SINGLE_AS_PS = PT_SINGLE_AS_LS;
+const PT_SINGLE_AS_PS: ParsedText = PT_SINGLE_AS_LS;
 
 // toString: LS, PS, and FF
 const PT_SINGLE_TOSTRING = '义' + LS + PS;
@@ -238,10 +241,10 @@ const PT_SINGLE_CRLF       = '义' + CRLF;
 const PT_SINGLE_CRLF_NORMALIZED = PT_SINGLE_CRLF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const PT_SINGLE_CRLF_AS_LS = [['义']];
+const PT_SINGLE_CRLF_AS_LS: ParsedText = [['义']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const PT_SINGLE_CRLF_AS_PS = [['义']];
+const PT_SINGLE_CRLF_AS_PS: ParsedText = [['义']];
 
 // toString: LS, PS, and FF
 const PT_SINGLE_CRLF_TOSTRING = '义' + LS + PS;
@@ -260,10 +263,10 @@ const PT_SINGLE_FF         = '义' + FF;
 const PT_SINGLE_FF_NORMALIZED = PT_SINGLE_FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const PT_SINGLE_FF_AS_LS = [['义'+FF]];
+const PT_SINGLE_FF_AS_LS: ParsedText = [['义'+FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const PT_SINGLE_FF_AS_PS = PT_SINGLE_FF_AS_LS;
+const PT_SINGLE_FF_AS_PS: ParsedText = PT_SINGLE_FF_AS_LS;
 
 // toString: LS, PS, and FF
 const PT_SINGLE_FF_TOSTRING = '义' + FF + LS + PS;
@@ -282,10 +285,10 @@ const PT_SINGLE_CRLF_FF    = '义' + CRLF + FF;
 const PT_SINGLE_CRLF_FF_NORMALIZED = PT_SINGLE_CRLF_FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const PT_SINGLE_CRLF_FF_AS_LS = [['义', FF]];
+const PT_SINGLE_CRLF_FF_AS_LS: ParsedText = [['义', FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const PT_SINGLE_CRLF_FF_AS_PS = [['义'], [FF]];
+const PT_SINGLE_CRLF_FF_AS_PS: ParsedText = [['义'], [FF]];
 
 // toString: LS, PS, and FF
 const PT_SINGLE_CRLF_FF_TOSTRING = '义' + LS + FF + LS + PS;

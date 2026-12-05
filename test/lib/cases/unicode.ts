@@ -10,6 +10,9 @@ import {
     EOL_EBCDIC                  as EBCDIC
 } from '../../../src/lib/EOLs.js';
 
+import type {
+    ParsedText
+} from '../../../src/lib/ParsedText.js';
 
 /**
  * ===============
@@ -30,7 +33,7 @@ const UNICODE_TYPICAL = (
 const UNICODE_TYPICAL_NORMALIZED = UNICODE_TYPICAL;
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_TYPICAL_AS_LS = [
+const UNICODE_TYPICAL_AS_LS: ParsedText = [
 
     [
         'Paragraph 1: Line 1 - Some text here.',
@@ -46,7 +49,7 @@ const UNICODE_TYPICAL_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_TYPICAL_AS_PS = UNICODE_TYPICAL_AS_LS;
+const UNICODE_TYPICAL_AS_PS: ParsedText = UNICODE_TYPICAL_AS_LS;
 
 // toString: LS, PS, and FF
 const UNICODE_TYPICAL_TOSTRING = UNICODE_TYPICAL;
@@ -74,7 +77,7 @@ const UNICODE_NOT_END_WITH_LSPS = (
 const UNICODE_NOT_END_WITH_LSPS_NORMALIZED = UNICODE_NOT_END_WITH_LSPS;
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_NOT_END_WITH_LSPS_AS_LS = [
+const UNICODE_NOT_END_WITH_LSPS_AS_LS: ParsedText = [
 
     [
         'Paragraph 1: Line 1 - 这是第一段的开头。',
@@ -90,7 +93,7 @@ const UNICODE_NOT_END_WITH_LSPS_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_NOT_END_WITH_LSPS_AS_PS = UNICODE_NOT_END_WITH_LSPS_AS_LS;
+const UNICODE_NOT_END_WITH_LSPS_AS_PS: ParsedText = UNICODE_NOT_END_WITH_LSPS_AS_LS;
 
 // toString: LS, PS, and FF
 const UNICODE_NOT_END_WITH_LSPS_TOSTRING = (
@@ -115,10 +118,10 @@ const UNICODE_EMPTY_PARAGRAPH      = PS;
 const UNICODE_EMPTY_PARAGRAPH_NORMALIZED = UNICODE_EMPTY_PARAGRAPH;
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_EMPTY_PARAGRAPH_AS_LS = [[]];
+const UNICODE_EMPTY_PARAGRAPH_AS_LS: ParsedText = [[]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_EMPTY_PARAGRAPH_AS_PS = UNICODE_EMPTY_PARAGRAPH_AS_LS;
+const UNICODE_EMPTY_PARAGRAPH_AS_PS: ParsedText = UNICODE_EMPTY_PARAGRAPH_AS_LS;
 
 // toString: LS, PS, and FF
 const UNICODE_EMPTY_PARAGRAPH_TOSTRING = PS;
@@ -137,10 +140,10 @@ const UNICODE_EMPTY_LINE           = LS;
 const UNICODE_EMPTY_LINE_NORMALIZED = UNICODE_EMPTY_LINE;
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_EMPTY_LINE_AS_LS = [['']];
+const UNICODE_EMPTY_LINE_AS_LS: ParsedText = [['']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_EMPTY_LINE_AS_PS = UNICODE_EMPTY_LINE_AS_LS;
+const UNICODE_EMPTY_LINE_AS_PS: ParsedText = UNICODE_EMPTY_LINE_AS_LS;
 
 // toString: LS, PS, and FF
 const UNICODE_EMPTY_LINE_TOSTRING = LS + PS;
@@ -159,10 +162,10 @@ const UNICODE_EMPTY_PARAGRAPH_LINE = LS + PS;
 const UNICODE_EMPTY_PARAGRAPH_LINE_NORMALIZED = UNICODE_EMPTY_PARAGRAPH_LINE;
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_EMPTY_PARAGRAPH_LINE_AS_LS = [['']];
+const UNICODE_EMPTY_PARAGRAPH_LINE_AS_LS: ParsedText = [['']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_EMPTY_PARAGRAPH_LINE_AS_PS = UNICODE_EMPTY_PARAGRAPH_LINE_AS_LS;
+const UNICODE_EMPTY_PARAGRAPH_LINE_AS_PS: ParsedText = UNICODE_EMPTY_PARAGRAPH_LINE_AS_LS;
 
 // toString: LS, PS, and FF
 const UNICODE_EMPTY_PARAGRAPH_LINE_TOSTRING = LS + PS;
@@ -181,10 +184,10 @@ const UNICODE_SINGLE            = '爱';
 const UNICODE_SINGLE_NORMALIZED = UNICODE_SINGLE;
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_SINGLE_AS_LS = [['爱']];
+const UNICODE_SINGLE_AS_LS: ParsedText = [['爱']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_SINGLE_AS_PS = UNICODE_SINGLE_AS_LS;
+const UNICODE_SINGLE_AS_PS: ParsedText = UNICODE_SINGLE_AS_LS;
 
 // toString: LS, PS, and FF
 const UNICODE_SINGLE_TOSTRING = '爱' + LS + PS;
@@ -203,10 +206,10 @@ const UNICODE_SINGLE_LS         = '爱' + LS;
 const UNICODE_SINGLE_LS_NORMALIZED = UNICODE_SINGLE_LS;
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_SINGLE_LS_AS_LS = [['爱']];
+const UNICODE_SINGLE_LS_AS_LS: ParsedText = [['爱']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_SINGLE_LS_AS_PS = UNICODE_SINGLE_LS_AS_LS;
+const UNICODE_SINGLE_LS_AS_PS: ParsedText = UNICODE_SINGLE_LS_AS_LS;
 
 // toString: LS, PS, and FF
 const UNICODE_SINGLE_LS_TOSTRING = '爱' + LS + PS;
@@ -225,10 +228,10 @@ const UNICODE_SINGLE_PS         = '爱' + PS;
 const UNICODE_SINGLE_PS_NORMALIZED = UNICODE_SINGLE_PS;
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_SINGLE_PS_AS_LS = [['爱']];
+const UNICODE_SINGLE_PS_AS_LS: ParsedText = [['爱']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_SINGLE_PS_AS_PS = UNICODE_SINGLE_PS_AS_LS;
+const UNICODE_SINGLE_PS_AS_PS: ParsedText = UNICODE_SINGLE_PS_AS_LS;
 
 // toString: LS, PS, and FF
 const UNICODE_SINGLE_PS_TOSTRING = '爱' + LS + PS;
@@ -247,10 +250,10 @@ const UNICODE_SINGLE_LSPS       = '爱' + LS + PS;
 const UNICODE_SINGLE_LSPS_NORMALIZED = UNICODE_SINGLE_LSPS;
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_SINGLE_LSPS_AS_LS = [['爱']];
+const UNICODE_SINGLE_LSPS_AS_LS: ParsedText = [['爱']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_SINGLE_LSPS_AS_PS = UNICODE_SINGLE_LSPS_AS_LS;
+const UNICODE_SINGLE_LSPS_AS_PS: ParsedText = UNICODE_SINGLE_LSPS_AS_LS;
 
 // toString: LS, PS, and FF
 const UNICODE_SINGLE_LSPS_TOSTRING = '爱' + LS + PS;
@@ -291,7 +294,7 @@ const UNICODE_MIXED_NORMALIZED = (
 );
 
 // Parsed text: Non-Unicode-EOL as LS
-const UNICODE_MIXED_AS_LS = [
+const UNICODE_MIXED_AS_LS: ParsedText = [
 
     [
         'Paragraph 1: Line 1 - Some text here.',
@@ -317,7 +320,7 @@ const UNICODE_MIXED_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const UNICODE_MIXED_AS_PS = [
+const UNICODE_MIXED_AS_PS: ParsedText = [
     [
         'Paragraph 1: Line 1 - Some text here.',
         'Paragraph 1: Line 2 - 更多的文字。'

@@ -6,6 +6,9 @@ import {
     EOL_EBCDIC                  as EBCDIC
 } from '../../../src/lib/EOLs.js';
 
+import type {
+    ParsedText
+} from '../../../src/lib/ParsedText.js';
 
 /**
  * ==============
@@ -32,7 +35,7 @@ const EBCDIC_TYPICAL_NORMALIZED = (
 );
 
 // Parsed text: Non-Unicode-EOL as LS
-const EBCDIC_TYPICAL_AS_LS = [
+const EBCDIC_TYPICAL_AS_LS: ParsedText = [
   
     [
         'Page 1: Line 1 - Some text here.',
@@ -46,7 +49,7 @@ const EBCDIC_TYPICAL_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const EBCDIC_TYPICAL_AS_PS = [
+const EBCDIC_TYPICAL_AS_PS: ParsedText = [
 
     [
         'Page 1: Line 1 - Some text here.'
@@ -110,7 +113,7 @@ const EBCDIC_NOT_END_WITH_EOL_NORMALIZED = (
 );
 
 // Parsed text: Non-Unicode-EOL as LS
-const EBCDIC_NOT_END_WITH_EOL_AS_LS = [
+const EBCDIC_NOT_END_WITH_EOL_AS_LS: ParsedText = [
   [
     'Line 1: Page 1 - 这是第一页的开头。',
 
@@ -123,7 +126,7 @@ const EBCDIC_NOT_END_WITH_EOL_AS_LS = [
 ];
 
 // Parsed text: Non-Unicode-EOL as PS
-const EBCDIC_NOT_END_WITH_EOL_AS_PS = [
+const EBCDIC_NOT_END_WITH_EOL_AS_PS: ParsedText = [
 
     [
         'Line 1: Page 1 - 这是第一页的开头。'
@@ -171,10 +174,10 @@ const EBCDIC_EMPTY_LINE      = EBCDIC;
 const EBCDIC_EMPTY_LINE_NORMALIZED = CRLF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const EBCDIC_EMPTY_LINE_AS_LS = [['']];
+const EBCDIC_EMPTY_LINE_AS_LS: ParsedText = [['']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const EBCDIC_EMPTY_LINE_AS_PS = [[]];
+const EBCDIC_EMPTY_LINE_AS_PS: ParsedText = [[]];
 
 // toString: LS, PS, and FF
 const EBCDIC_EMPTY_LINE_TOSTRING = LS + PS;
@@ -193,10 +196,10 @@ const EBCDIC_EMPTY_PAGE      = FF;
 const EBCDIC_EMPTY_PAGE_NORMALIZED = FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const EBCDIC_EMPTY_PAGE_AS_LS = [[FF]];
+const EBCDIC_EMPTY_PAGE_AS_LS: ParsedText = [[FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const EBCDIC_EMPTY_PAGE_AS_PS = EBCDIC_EMPTY_PAGE_AS_LS;
+const EBCDIC_EMPTY_PAGE_AS_PS: ParsedText = EBCDIC_EMPTY_PAGE_AS_LS;
 
 // toString: LS, PS, and FF
 const EBCDIC_EMPTY_PAGE_TOSTRING = FF + LS + PS;
@@ -215,10 +218,10 @@ const EBCDIC_EMPTY_LINE_PAGE = EBCDIC + FF;
 const EBCDIC_EMPTY_LINE_PAGE_NORMALIZED = CRLF + FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const EBCDIC_EMPTY_LINE_PAGE_AS_LS = [['', FF]];
+const EBCDIC_EMPTY_LINE_PAGE_AS_LS: ParsedText = [['', FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const EBCDIC_EMPTY_LINE_PAGE_AS_PS = [[], [FF]];
+const EBCDIC_EMPTY_LINE_PAGE_AS_PS: ParsedText = [[], [FF]];
 
 // toString: LS, PS, and FF
 const EBCDIC_EMPTY_LINE_PAGE_TOSTRING = LS + FF + LS + PS;
@@ -237,10 +240,10 @@ const EBCDIC_SINGLE        = '智';
 const EBCDIC_SINGLE_NORMALIZED = '智';
 
 // Parsed text: Non-Unicode-EOL as LS
-const EBCDIC_SINGLE_AS_LS = [['智']];
+const EBCDIC_SINGLE_AS_LS: ParsedText = [['智']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const EBCDIC_SINGLE_AS_PS = EBCDIC_SINGLE_AS_LS;
+const EBCDIC_SINGLE_AS_PS: ParsedText = EBCDIC_SINGLE_AS_LS;
 
 // toString: LS, PS, and FF
 const EBCDIC_SINGLE_TOSTRING = '智' + LS + PS;
@@ -259,10 +262,10 @@ const EBCDIC_SINGLE_EOL    = '智' + EBCDIC;
 const EBCDIC_SINGLE_EOL_NORMALIZED = '智' + CRLF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const EBCDIC_SINGLE_EOL_AS_LS = [['智']];
+const EBCDIC_SINGLE_EOL_AS_LS: ParsedText = [['智']];
 
 // Parsed text: Non-Unicode-EOL as PS
-const EBCDIC_SINGLE_EOL_AS_PS = [['智']];
+const EBCDIC_SINGLE_EOL_AS_PS: ParsedText = [['智']];
 
 // toString: LS, PS, and FF
 const EBCDIC_SINGLE_EOL_TOSTRING = '智' + LS + PS;
@@ -281,10 +284,10 @@ const EBCDIC_SINGLE_FF     = '智' + FF;
 const EBCDIC_SINGLE_FF_NORMALIZED = '智' + FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const EBCDIC_SINGLE_FF_AS_LS = [['智' + FF]];
+const EBCDIC_SINGLE_FF_AS_LS: ParsedText = [['智' + FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const EBCDIC_SINGLE_FF_AS_PS = EBCDIC_SINGLE_FF_AS_LS;
+const EBCDIC_SINGLE_FF_AS_PS: ParsedText = EBCDIC_SINGLE_FF_AS_LS;
 
 // toString: LS, PS, and FF
 const EBCDIC_SINGLE_FF_TOSTRING = '智' + FF + LS + PS;
@@ -303,10 +306,10 @@ const EBCDIC_SINGLE_EOL_FF = '智' + EBCDIC + FF;
 const EBCDIC_SINGLE_EOL_FF_NORMALIZED = '智' + CRLF + FF;
 
 // Parsed text: Non-Unicode-EOL as LS
-const EBCDIC_SINGLE_EOL_FF_AS_LS = [['智', FF]];
+const EBCDIC_SINGLE_EOL_FF_AS_LS: ParsedText = [['智', FF]];
 
 // Parsed text: Non-Unicode-EOL as PS
-const EBCDIC_SINGLE_EOL_FF_AS_PS = [['智'], [FF]];
+const EBCDIC_SINGLE_EOL_FF_AS_PS: ParsedText = [['智'], [FF]];
 
 // toString: LS, PS, and FF
 const EBCDIC_SINGLE_EOL_FF_TOSTRING = '智' + LS + FF + LS + PS;
@@ -370,4 +373,4 @@ export {
     EBCDIC_SINGLE_EOL_FF_AS_PS,
     EBCDIC_SINGLE_EOL_FF_TOSTRING
 
-}
+};
