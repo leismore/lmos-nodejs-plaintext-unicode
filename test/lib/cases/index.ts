@@ -1068,6 +1068,18 @@ const MISC: Case[] = [
 
 ];
 
+// All
+const ALL: Case[] = [
+    ES,
+    ...UNICODE,
+    ...PLAIN_TEXT,
+    ...MAC9,
+    ...MAC,
+    ...UNIX,
+    ...WIN,
+    ...EBCDIC,
+    ...MISC
+];
 
 export {
     ES,
@@ -1078,7 +1090,9 @@ export {
     UNIX,
     WIN,
     EBCDIC,
-    MISC
+    MISC,
+
+    ALL
 };
 
 export type { Case };
