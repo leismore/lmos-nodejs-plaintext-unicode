@@ -6,6 +6,7 @@ import assert                          from 'node:assert/strict';
 import test                            from 'node:test';
 
 import {
+    PTUError,
     PlainTextUni,
     NonUnicodeEOL,
     PLAINTEXT_LINE_BREAK        as CRLF,
@@ -23,6 +24,12 @@ class PTUTester {
 
     constructor(testCase: Case) {
         this.case = testCase;
+    }
+
+    public static testAll_InvalidInputs(): void {
+        PTUTester.testNormalizeEOL_InvalidInputs();
+        PTUTester.testConstructor_InvalidInputs();
+        PTUTester.testToString_InvalidInputs();
     }
 
     public testAll(): void {
@@ -144,6 +151,83 @@ class PTUTester {
             });
 
         }); // End of the top-level test.
+
+    }
+
+
+    public static testNormalizeEOL_InvalidInputs(): void {
+
+        test('PlainTextUni.normalizeEOL - Invalid Inputs', async (t) => {
+
+            // Invalid text
+            await t.test('Invalid text', () => {
+
+                assert.throws(() => {
+                    // @ts-expect-error
+                    PlainTextUni.normalizeEOL(123);
+                }, PTUError, 'A PTUError should be thrown');
+
+            });
+
+            // Invalid EOL
+            await t.test('Invalid EOL', () => {
+
+                assert.throws(() => {
+                    // @ts-expect-error
+                    PlainTextUni.normalizeEOL('some text here', 'invalid');
+                }, PTUError, 'A PTUError should be thrown');
+
+            });
+
+        });  // End of the top-level test.
+
+    }
+
+    public static testConstructor_InvalidInputs(): void {
+
+        test('PlainTextUni.constructor - Invalid Inputs', async (t) => {
+
+            // Invalid text
+            await t.test('Invalid text', () => {
+
+                assert.throws(() => {
+                    // @ts-expect-error
+                    new PlainTextUni(123);
+                }, PTUError, 'A PTUError should be thrown');
+
+            });
+
+            // Invalid nlfAs
+            await t.test('Invalid nlfAs', () => {
+
+                assert.throws(() => {
+                    // @ts-expect-error
+                    new PlainTextUni('some text here', 'invalid');
+                }, PTUError, 'A PTUError should be thrown');
+
+            });
+
+        });  // End of the top-level test.
+
+    }
+
+    public static testToString_InvalidInputs(): void {
+
+        test('PlainTextUni.toString - Invalid Inputs', async (t) => {
+
+            // Invalid EOL
+            await t.test('Invalid EOL', () => {
+
+                const pt = new PlainTextUni('some text here');
+
+                assert.throws(() => {
+                    // @ts-expect-error
+                    pt.toString('invalid');
+                }, PTUError, 'A PTUError should be thrown');
+
+            });
+
+        });  // End of the top-level test.
 
     }
 }
