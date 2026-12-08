@@ -18,6 +18,10 @@ Help us to pay our bills, so we can focus on developing and maintaining this pro
 
 * [Kyle Chinn / 秦凯](https://kyle.chinn.leismore.org) since 08 December 2026
 
+## References
+
+* Leismore™ Plain-Text Specification <https://github.com/leismore/lmos-spec-plaintext>
+
 
 
 
